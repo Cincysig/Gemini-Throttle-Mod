@@ -116,7 +116,7 @@ def camera(az, el):
 
 
 def render(items, az=35, el=28, size=(1600, 1000), margin=60, ss=2, labels=None, out=None,
-           title=None, fit_items=None, edge_deg=28):
+           title=None, fit_items=None, edge_deg=28, depth_jump=2.5):
     """items: list of (name, mesh, rgb). labels: list of (text, xyz, side) side in 'l','r','t','b'."""
     W, H = size[0] * ss, size[1] * ss
     r, u, f = camera(az, el)
@@ -163,7 +163,7 @@ def render(items, az=35, el=28, size=(1600, 1000), margin=60, ss=2, labels=None,
         a = (slice(0, H - dy), slice(0, W - dx))
         b = (slice(dy, H), slice(dx, W))
         e = (ib[a] != ib[b])
-        e |= (np.abs(zf[a] - zf[b]) > 2.5)
+        e |= (np.abs(zf[a] - zf[b]) > depth_jump)
         e |= ((nb[a] * nb[b]).sum(-1) < cosd) & (ib[a] > 0)
         edge[a] |= e
         edge[b] |= e

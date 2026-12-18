@@ -1,4 +1,5 @@
 import sys, os; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import cairocffi as cairo
 from render import *
 OUT = os.path.join(REPO, 'docs', 'images')
 os.makedirs(OUT + '/parts', exist_ok=True)
@@ -15,29 +16,75 @@ which = sys.argv[1:] or ['hero', 'exploded', 'steps', 'travel', 'parts']
 def full(k):
     return (k, P[k], color_of(k))
 
+
+def legend_closeup(scale_px_per_mm=14):
+    """The four slot-insert words as seen from the seat (forward up, inboard right), stacked MAX..OFF."""
+    ins = P['insert']
+    W, H = 3600, 420
+    X0, X1, Y0, Y1 = 21.0, 40.0, 100.0, 350.0
+    frame = box((X0, Y0, 300), (X1, Y1, 300.1))
+    surf = render([('insert', ins, (0.86, 0.84, 0.68))], az=0, el=89.9, size=(W, H), margin=0, ss=2,
+                  edge_deg=10, depth_jump=0.05, fit_items=[('f', frame, (1, 1, 1))], out='/tmp/_legend_top.png')
+    im = cv2.imread('/tmp/_legend_top.png')
+    sc = min(W / (Y1 - Y0), H / (X1 - X0))
+    rot = cv2.rotate(im, cv2.ROTATE_90_COUNTERCLOCKWISE)          # forward up, inboard right
+    def to_rot(x, y): return H / 2 - (x - (X1 + X0) / 2) * sc, (W - 1) - (W / 2 + ((Y1 + Y0) / 2 - y) * sc)
+    rows = []
+    for y in (142.2, 182.9, 252.9, 287.8):                         # MAX, MIL, IDLE, OFF
+        xr0, yp = to_rot(38.5, y); xr1, _ = to_rot(22.5, y)
+        rows.append(rot[int(yp - 2.6 * sc):int(yp + 2.6 * sc), int(xr0):int(xr1)])
+    pad = np.full((10, rows[0].shape[1], 3), 255, np.uint8)
+    out = np.vstack(sum([[r, pad] for r in rows], [])[:-1])
+    f = scale_px_per_mm / sc
+    return cv2.resize(out, None, fx=f, fy=f, interpolation=cv2.INTER_AREA)
+
+
+def paste_inset(path, inset, corner='br', caption='Slot insert legend, seen from the seat', margin=24):
+    probe = cairo.Context(cairo.ImageSurface(cairo.FORMAT_RGB24, 10, 10))
+    probe.select_font_face('DejaVu Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    probe.set_font_size(15)
+    tw = int(probe.text_extents(caption)[4]) + 4
+    img = cv2.imread(path)
+    h, w = inset.shape[:2]
+    bw = max(w, tw) + 20                                  # box width
+    H, W = img.shape[:2]
+    bx = W - bw - margin if corner[1] == 'r' else margin   # box left
+    by = H - h - 48 - margin if corner[0] == 'b' else margin + 40
+    cv2.rectangle(img, (bx, by), (bx + bw, by + h + 48), (255, 255, 255), -1)
+    cv2.rectangle(img, (bx, by), (bx + bw, by + h + 48), (90, 90, 90), 1, cv2.LINE_AA)
+    x = bx + (bw - w) // 2
+    img[by + 38:by + 38 + h, x:x + w] = inset
+    cv2.imwrite(path, img)
+    surf = cairo.ImageSurface.create_from_png(path); ctx = cairo.Context(surf)
+    ctx.select_font_face('DejaVu Sans', cairo.FONT_SLANT_NORMAL, cairo.FONT_WEIGHT_BOLD)
+    ctx.set_font_size(15); ctx.set_source_rgb(0.15, 0.16, 0.2)
+    ctx.move_to(bx + (bw - tw) // 2 + 2, by + 24); ctx.show_text(caption)
+    surf.write_to_png(path)
+
 if 'hero' in which:
     items = [full(k) for k in ALL]
     labels = [('Sub-console rail', 'rail', 'auto'), ('Slot insert', 'insert', 'auto'), ('Aft closeout', 'closeout', 'auto'),
               ('Arms', 'arm_in', 'auto'), ('Finger lifts', 'lift_out', 'auto'), ('Detent wear strip', 'strip', 'auto'),
               ('Quadrant base', 'quadrant', 'auto'), ('WinWing Gemini (bought)', 'gem_housing', 'auto'),
               ('Floor cradle', 'cradle', 'auto'), ('OpenHornet console floor', 'floor', 'auto')]
-    render(items, az=-35, el=22, size=(1600, 1150), margin=70, labels=labels, out=OUT + '/assembly.png')
+    render(items, az=35, el=24, size=(1600, 1150), margin=70, labels=labels, out=OUT + '/assembly.png')
+    paste_inset(OUT + '/assembly.png', legend_closeup(13), corner='br')
 
 if 'exploded' in which:
     off = {'floor': (0, 0, 0), 'cradle': (0, 0, 0)}
     for g in GEMINI: off[g] = (0, 0, 70)
     off['quadrant'] = (0, 0, 160)
-    off['strip'] = (0, 0, 230)
+    off['strip'] = (0, 0, 300)
     for a in ('arm_in', 'lift_in'): off[a] = (-110, 0, 70)
     for a in ('arm_out', 'lift_out'): off[a] = (110, 0, 70)
     for a in ('rail', 'insert', 'closeout'): off[a] = (0, 0, 360)
     off['insert'] = (-60, 0, 450); off['closeout'] = (0, 0, 520)
     items = [(k, moved(P[k], off[k]), color_of(k)) for k in ALL]
     labels = [('Sub-console rail', 'rail', 'auto'), ('Slot insert', 'insert', 'auto'), ('Aft closeout', 'closeout', 'auto'),
-              ('Inboard arm + finger lift', 'arm_in', 'l'), ('Outboard arm + finger lift', 'arm_out', 'r'),
+              ('Inboard arm + finger lift', 'arm_in', 'r'), ('Outboard arm + finger lift', 'arm_out', 'l'),
               ('Detent wear strip', 'strip', 'auto'), ('Quadrant base', 'quadrant', 'auto'),
               ('WinWing Gemini', 'gem_housing', 'auto'), ('Floor cradle', 'cradle', 'auto'), ('Console floor', 'floor', 'auto')]
-    render(items, az=-35, el=20, size=(1600, 1300), margin=60, labels=labels, out=OUT + '/exploded.png')
+    render(items, az=35, el=20, size=(1600, 1300), margin=60, labels=labels, out=OUT + '/exploded.png')
 
 if 'steps' in which:
     STEPS = [
@@ -59,7 +106,9 @@ if 'steps' in which:
         labels = [(SHORT.get(k, 'WinWing Gemini'), k, SIDE.get(k, 'auto')) for k in new if not k.startswith('gem_') or k == 'gem_housing']
         if fn == 'step4_arms.png':
             labels = [('Arms (inboard and outboard)', 'arm_in', 'l'), ('Finger lifts', 'lift_out', 'r')]
-        render(items, az=-35, el=22, size=(1200, 900), margin=50, labels=labels, out=OUT + '/' + fn, title=title, fit_items=fit)
+        render(items, az=35, el=24, size=(1200, 900), margin=50, labels=labels, out=OUT + '/' + fn, title=title, fit_items=fit)
+        if fn == 'step5_top.png':
+            paste_inset(OUT + '/' + fn, legend_closeup(10), corner='br')
 
 if 'travel' in which:
     items = [('floor', P['floor'], C['floor']), ('cradle', P['cradle'], C['old']), ('quadrant', P['quadrant'], C['old']),
@@ -76,9 +125,11 @@ if 'travel' in which:
 
 if 'parts' in which:
     VIEWS = {'cradle': (-35, 25), 'quadrant': (-40, 22), 'strip': (150, 20), 'arm_in': (-15, 12), 'arm_out': (165, 12),
-             'lift_in': (-15, 12), 'lift_out': (165, 12), 'insert': (-30, 35), 'closeout': (-30, 40), 'rail': (-35, 35)}
+             'lift_in': (-15, 12), 'lift_out': (165, 12), 'insert': (35, 35), 'closeout': (-30, 40), 'rail': (-35, 35)}
     for k, (az, el) in VIEWS.items():
         render([(k, P[k], C['part'])], az=az, el=el, size=(900, 650), margin=50, out=f'{OUT}/parts/{k}.png', title=NAMES[k])
+        if k == 'insert':
+            paste_inset(f'{OUT}/parts/{k}.png', legend_closeup(12), corner='br', caption='Legend, seen from the seat')
     # contact sheet
     tiles = []
     for k in VIEWS:

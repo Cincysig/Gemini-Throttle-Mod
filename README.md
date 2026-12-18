@@ -11,7 +11,7 @@ This project adapts the [OpenHornet](https://github.com/jrsteensen/OpenHornet) F
 - bolt down to the existing OpenHornet floor inserts;
 - print every part in black PETG and use only standard hardware.
 
-The grips are left out of the pictures. The model only has estimated stand-ins for them.
+The pictures are drawn from the pilot's side (aft and inboard, looking forward). The grips are left out because the model only has estimated stand-ins for them.
 
 ## Start here
 
