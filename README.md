@@ -1,6 +1,6 @@
 # Gemini Throttle Mod for the OpenHornet left console
 
-> **Status: work in progress.** Every part is designed and has been checked in CAD. Nothing has been printed and assembled as a set yet, so expect changes after the first test fit.
+> **Status: work in progress.** The parts have been printed, but functional testing in the OpenHornet cockpit isn't finished. Expect changes as testing goes on.
 
 ![The mod assembled in the OpenHornet left-console bay](docs/images/assembly.png)
 
@@ -32,7 +32,8 @@ The grips are left out of the pictures. The model only has estimated stand-ins f
 |---|---|
 | CAD design | Current (Nov 23, 2026); see the [changelog](CHANGELOG.md) |
 | CAD clearance and travel checks | Done for the current parts |
-| Printing and test fit | Not started |
+| Printing | Done |
+| Functional testing in the OpenHornet cockpit | In progress, not finished |
 | Aft closeout fixing | Open; see [open items](docs/open-items.md) |
 
 ## Travel
@@ -58,7 +59,7 @@ docs/build-guide.md    Step-by-step assembly with pictures
 docs/hardware.md       Buy list and where each fastener goes
 docs/travel.md         Detent angles and grip travel
 docs/design-notes.md   Key geometry and what was checked in CAD
-docs/open-items.md     Open decisions and checks for the test fit
+docs/open-items.md     Open decisions and checks still to finish
 docs/images/           Pictures used in the docs
 tools/render/          Scripts that make the pictures from the STL files
 CHANGELOG.md           Version history of each part

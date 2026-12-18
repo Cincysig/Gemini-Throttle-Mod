@@ -2,6 +2,10 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-17: status update
+
+The parts have been printed. Functional testing in the OpenHornet cockpit is in progress and not yet finished.
+
 ## 2026-12-17: documentation and CAD source
 
 No geometry changes. Added:

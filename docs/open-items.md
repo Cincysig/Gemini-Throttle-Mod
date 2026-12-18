@@ -6,10 +6,12 @@
   - On the inboard lip, a 4-40 heat-set insert won't fit: the wall under the lip screw is too thin.
   - On the rail side, the screw sits on the rail's inboard edge.
 
-## Checks to do at the first test fit
+## Functional checks still to finish in the cockpit
+
+The parts have been printed, but not every check below has been done in the OpenHornet cockpit yet. Tick each one as it passes.
 
 - [ ] **OFF stop vs the Gemini's aft stop.** The printed OFF stop is at −29.5° and the Gemini stops at about −30°. Confirm that the strip's stop engages first.
-- [ ] **Arm screw holes.** The arm root holes were mirrored front to back to match the Gemini lever blocks. Confirm that the first arm bolts on squarely before printing the second one.
+- [ ] **Arm screw holes.** The arm root holes were mirrored front to back to match the Gemini lever blocks. Confirm that both arms bolt on squarely.
 - [ ] **Gemini housing clearance.** Check the arms against the real Gemini housing at full forward travel.
 - [ ] **NavyAce grips.** The grips in the model are estimated stand-ins seated on the M4 tongue. Measure the real grips and recheck their clearance to the slot insert, closeout and rail through full travel, including with the throttles split.
 - [ ] **Finger lifts.** The printed sliders are 6.3 mm shorter than the kit part. Check the feel at the OFF/IDLE gate and the AB bump.
@@ -19,4 +21,4 @@
 ## Repository to-dos
 
 - [ ] Add STEP exports of the modified parts so they can be edited without Fusion.
-- [ ] Add photos from the test fit.
+- [ ] Add photos of the printed parts and the build.

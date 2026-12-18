@@ -1,6 +1,6 @@
 # Build guide
 
-> **Work in progress.** This guide comes from the CAD model. Nothing has been built yet, so treat each step as a plan, and check each fit as you go. Steps marked **Check** are things the model can't prove. Collect what you find in [open items](open-items.md).
+> **Work in progress.** The parts have been printed, but the full build hasn't been functionally tested in the OpenHornet cockpit yet. The steps come from the CAD model, so treat each one as a plan and check each fit as you go. Steps marked **Check** are things the model can't prove. Collect what you find in [open items](open-items.md).
 
 ![Exploded view](images/exploded.png)
 
@@ -54,7 +54,7 @@
 2. Bolt each arm to its Gemini lever block with two **M4 × 12 countersunk screws** (ISO 10642).
    - The inboard arm goes on the inboard side of the quadrant base, and the outboard arm on the outboard side.
    - The arm holes are 82° countersunk, so cap screws won't seat properly.
-3. **Check:** the arm should sit square on the lever block. If it doesn't, stop before printing the second arm.
+3. **Check:** the arm should sit square on the lever block. If it doesn't, stop and note it in [open items](open-items.md) before going further.
 4. Fit the NavyAce grips to the arms.
 
 ## Step 5: Sub-console rail, slot insert and aft closeout

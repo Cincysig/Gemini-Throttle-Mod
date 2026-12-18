@@ -15,7 +15,7 @@ Angles are arm angles about the Gemini lever axle, with forward positive. They c
 ## Gemini limits
 
 - Measured on the Gemini with an arm fitted, the lever stops at about −30° aft and +57° forward.
-- The printed OFF stop at −29.5° is only 0.5° short of the Gemini's aft stop. **At test fit, check that the finger lift reaches the strip's OFF stop before the Gemini bottoms out.** If the Gemini stops first, move the OFF stop forward by the difference.
+- The printed OFF stop at −29.5° is only 0.5° short of the Gemini's aft stop. **In the cockpit, check that the finger lift reaches the strip's OFF stop before the Gemini bottoms out.** If the Gemini stops first, move the OFF stop forward by the difference.
 
 ## How the travel was made to match OpenHornet
 
