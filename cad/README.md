@@ -12,7 +12,7 @@ The design lives in Autodesk Fusion. All the files here were exported from it on
 |---|---|
 | `floor_cradle.f3d` | Floor cradle v6 |
 | `quadrant_base_and_wear_strip.f3d` | Quadrant base v7 and detent wear strip v9 |
-| `slot_insert.f3d` | Slot insert v4 |
+| `slot_insert.f3d` | Slot insert v5 |
 | `arm_inboard_with_finger_lift.f3d` | Inboard arm v5 and inboard finger lift v5 |
 | `arm_outboard_with_finger_lift.f3d` | Outboard arm v7 and outboard finger lift v5 |
 | `aft_closeout.f3d` | Aft closeout v2 |
@@ -24,7 +24,7 @@ To use them, open Fusion and choose **File > Open > Open from my computer**, or 
 
 Some components still contain **hidden superseded bodies**, kept for history. They are named `SUPERSEDED …` or `zz SUPERSEDED …`. Only the visible bodies are current.
 
-When the slot insert was exported, Fusion returned a warning, although the file was written at full size. If `slot_insert.f3d` won't open, use `step/slot_insert_v4.step` instead.
+If `slot_insert.f3d` won't open (an earlier export of it gave a Fusion warning), use `step/slot_insert_v5.step` instead.
 
 ### `step/`: STEP files for any CAD program
 

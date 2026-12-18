@@ -2,6 +2,14 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-17: slot insert v5 (legend reads from the seat)
+
+- **Slot insert v5:** the OFF / IDLE / MIL / MAX words on v4 were upside down when seen from the seat.
+  - Each word is now turned 180° in the same place, so it reads like OpenHornet's FRICTION legend.
+  - The ticks, detent positions, 3 mm Arial lettering and 1 mm depth are unchanged. Each tick now stops 0.6 mm short of its word.
+  - Nothing else on the part changed. **Reprint the slot insert** if you printed v4.
+- Updated the print file, STEP, Fusion archive and pictures. Added a seat-view picture of the legend.
+
 ## 2026-12-17: status update
 
 The parts have been printed. Functional testing in the OpenHornet cockpit is in progress and not yet finished.

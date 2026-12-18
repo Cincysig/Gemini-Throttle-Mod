@@ -61,9 +61,12 @@ The quadrant base settings below come from the design notes. Where no setting is
 
 ![Slot insert](images/parts/insert.png)
 
-- **File:** [`slot_insert_v4_OH_tongue_mounts.stl`](../print/slot_insert_v4_OH_tongue_mounts.stl)
+- **File:** [`slot_insert_v5_legend_reads_from_seat.stl`](../print/slot_insert_v5_legend_reads_from_seat.stl)
 - **Print it:** top face down, with the legend on the bed. No supports.
 - **Job:** fills the inboard side of the throttle slot. It holds the slot brush and carries the OFF / IDLE / MIL / MAX legend.
+- **Legend:** v5 turns each word 180° so it reads from the seat, the same way as OpenHornet's FRICTION legend beside it. On v4 the words were upside down. Reprint v4 if you have it.
+
+![Slot insert legend seen from the seat](images/slot_insert_legend.png)
 
 ### 9. Aft closeout
 

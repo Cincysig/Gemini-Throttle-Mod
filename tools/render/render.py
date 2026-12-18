@@ -31,7 +31,7 @@ FILES = {
     'arm_out':  ('arm_outboard_Body108_v7_voids_filled.stl', 'arm'),
     'lift_in':  ('finger_lift_inboard_Body88_v5_tip_gap.stl', 'arm'),
     'lift_out': ('finger_lift_outboard_Body84_v5_tip_gap.stl', 'arm'),
-    'insert':   ('slot_insert_v4_OH_tongue_mounts.stl', 'id'),
+    'insert':   ('slot_insert_v5_legend_reads_from_seat.stl', 'id'),
     'closeout': ('aft_closeout_v2_OH_travel.stl', 'id'),
     'rail':     ('OH4A1A1-20_sub_console_rail_MOD_v2_channel_to_y334.stl', 'id'),
 }

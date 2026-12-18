@@ -30,7 +30,7 @@ The grips are left out of the pictures. The model only has estimated stand-ins f
 
 | Area | State |
 |---|---|
-| CAD design | Current (Nov 23, 2026); see the [changelog](CHANGELOG.md) |
+| CAD design | Current (Dec 17, 2026); see the [changelog](CHANGELOG.md) |
 | CAD clearance and travel checks | Done for the current parts |
 | Printing | Done |
 | Functional testing in the OpenHornet cockpit | In progress, not finished |
