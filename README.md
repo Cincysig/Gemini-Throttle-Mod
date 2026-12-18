@@ -19,7 +19,7 @@ The pictures are drawn from the pilot's side (aft and inboard, looking forward).
 |---|---|
 | Print the parts | [Parts to print](docs/parts.md): pictures, files and print orientation |
 | Build it | [Build guide](docs/build-guide.md): step by step, with pictures |
-| Buy the hardware | [Hardware](docs/hardware.md) |
+| Buy the hardware | [Hardware](docs/hardware.md), including the planned GX12 grip wiring |
 | Edit the design | [CAD files](cad/README.md): Fusion archives (.f3d) and STEP |
 | See what changed | [Changelog](CHANGELOG.md) |
 | See what's still open | [Open items](docs/open-items.md) |

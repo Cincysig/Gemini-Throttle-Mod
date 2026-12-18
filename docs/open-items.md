@@ -6,6 +6,11 @@
   - On the inboard lip, a 4-40 heat-set insert won't fit: the wall under the lip screw is too thin.
   - On the rail side, the screw sits on the rail's inboard edge.
 
+- [ ] **Grip wiring.** GX12 3-pin and 6-pin cordsets are planned between the Gemini base and the NavyAce grips ([hardware](hardware.md#grip-wiring-planned)). Still to decide:
+  - the pin-out of each cable;
+  - how many of each are needed;
+  - where the panel-mount sockets go (a CAD change to one of the printed parts).
+
 ## Functional checks still to finish in the cockpit
 
 The parts have been printed, but not every check below has been done in the OpenHornet cockpit yet. Tick each one as it passes.

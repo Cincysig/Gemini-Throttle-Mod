@@ -2,6 +2,11 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-17: grip wiring plan
+
+- Added the planned grip-to-base wiring to the [hardware list](docs/hardware.md#grip-wiring-planned): GX12 3-pin (20 AWG) and 6-pin (24 AWG) male-to-female cordsets, each 1 m long.
+- Added the open questions (pin-out, how many, where the sockets mount) to [open items](docs/open-items.md).
+
 ## 2026-12-17: slot insert v5 (legend reads from the seat)
 
 - **Slot insert v5:** the OFF / IDLE / MIL / MAX words on v4 were upside down when seen from the seat.

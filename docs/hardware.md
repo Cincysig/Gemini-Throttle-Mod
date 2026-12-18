@@ -19,6 +19,21 @@ McMaster-Carr part numbers are given where one was chosen. The OpenHornet bill o
 | 4-40 brass heat-set insert for plastics | 3 | 93365A120 | Aft closeout, pending |
 | #4-40 × 1/4" pan-head screw | 1 | 90272A106 | Aft closeout, pending |
 
+## Grip wiring (planned)
+
+The plan is to connect the NavyAce grips to the Gemini base with GX12 aviation-connector cordsets. These are male-to-female extension cables with a panel-mount end. They are not fitted or tested yet.
+
+| Item | Listing | Specs (from the listing title) | Qty |
+|---|---|---|---|
+| GX12 3-pin male-to-female cordset, 1 m (3.28 ft) | [Amazon B0F1C9158D](https://www.amazon.com/dp/B0F1C9158D) (Fupiomeef) | 3 pins, 20 AWG, 5 A / 125 V, panel mount, metal shell | To confirm |
+| GX12 6-pin male-to-female cordset, 1 m (3.28 ft) | [Amazon B0F1C41H9F](https://www.amazon.com/dp/B0F1C41H9F) | 6 pins, 24 AWG, 5 A / 125 V, panel mount, metal shell | To confirm |
+
+Still to decide (also in [open items](open-items.md)):
+
+- Which grip signals go on the 3-pin and which on the 6-pin cable, and the pin-out of each.
+- How many of each are needed: one set per grip, or one in total.
+- Where the panel-mount sockets go. None of the printed parts has a hole for them yet.
+
 ## Where it goes
 
 | Where | Hardware | Qty | Notes |
