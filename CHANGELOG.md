@@ -2,6 +2,15 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-17: documentation and CAD source
+
+No geometry changes. Added:
+
+- pictures and a step-by-step [build guide](docs/build-guide.md);
+- a [parts page](docs/parts.md);
+- the scripts that make the pictures (`tools/render/`);
+- the design source in [`cad/`](cad/README.md): Fusion archives (.f3d) for each modified component, and STEP files for each part and for the whole mod.
+
 ## 2026-11-23: double-check fixes (current print set)
 
 - **Quadrant base v7:**
