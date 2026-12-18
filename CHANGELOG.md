@@ -1,0 +1,36 @@
+# Changelog
+
+Superseded print files aren't kept in this repository.
+
+## 2026-11-23: double-check fixes (current print set)
+
+- **Quadrant base v7:**
+  - 90° countersinks (Ø6) on the inboard face for flush wear-strip screws.
+  - Closed a hairline internal gap that made the STL non-manifold.
+- **Detent wear strip v9:** the screw holes are now Ø2.6 pilot holes, and M3 countersunk screws thread straight into the strip. The previous bolt heads and nyloc nuts sat in the arms' path, which pass 1.8 mm from the base.
+- **Slot insert v4:** v3.1 had nothing under its front hole and a 4.5–5 mm gap at the aft end. v4:
+  - sits on the aux spacer top at the front and the cover plate's aft bar at the back;
+  - bolts through two tongues into OpenHornet's existing front and aft brush-bracket holes;
+  - moves the OFF tick 5.6 mm aft;
+  - removes the three old vertical screw holes.
+- **Outboard arm v7:** filled two sealed internal voids (about 0.9 cm³ in total).
+- **Hardware changes:**
+  - M4 countersunk screws for the arms, because the arm holes are 82° countersinks;
+  - M6 × 25 for the two centre bolts;
+  - #8-32 × 5/8" flat-head screws to the floor;
+  - M3 × 10 countersunk screws for the strip.
+
+## 2026-11-21
+
+- **Floor cradle v6:**
+  - added floor-screw through-holes, with 90° cone seats and Ø10 access holes (v4 and v5 had no through-holes);
+  - re-centred the outboard seats on the floor inserts.
+- **Finger-lift sliders v5:** trimmed each tip 0.9 mm so the two lifts can't touch (0.8 mm gap).
+
+## Earlier versions
+
+- **Floor cradle v4 → v5:** the whole mechanism moved 32 mm aft (cradle 170 → 202 mm long) to get full OpenHornet grip travel inside the Gemini's aft limit.
+- **Detent wear strip v8:** stop positions re-spaced for OpenHornet travel.
+- **Inboard arm v5 / outboard arm v6:** root holes mirrored front to back to match the Gemini lever blocks.
+- **Quadrant base v6:** wide feet, 45° gussets, and the detent crest split out as a bolt-on wear strip.
+- **Aft closeout v2** and **sub-console rail v2:** updated for OpenHornet travel; the rail's brush channel now runs to y 334.

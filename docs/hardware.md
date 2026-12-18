@@ -1,0 +1,33 @@
+# Hardware
+
+McMaster-Carr part numbers are given where one was chosen. The OpenHornet bill of materials already includes the parts marked "OpenHornet".
+
+## Buy list
+
+| Item | Qty | McMaster # | Used for |
+|---|---|---|---|
+| Strip brush, nylon, 2" overall, 1/8" backing, easy-cut, 5 ft | 1 | 7900T5 | Slot insert grooves and rail channel |
+| #8-32 × 5/8" 82° flat-head screw | 6 | 90275A196 (OpenHornet) | Cradle to floor |
+| M6 × 20 socket-head cap screw | 4 | | Gemini and quadrant feet to cradle (outer four) |
+| M6 × 25 socket-head cap screw | 2 | | Centre two, through the quadrant posts |
+| M6 hex nut | 6 | | Cradle nut pockets |
+| M4 × 12 countersunk socket screw (ISO 10642 / DIN 7991) | 4 | | Arms to Gemini lever blocks |
+| M3 × 10 countersunk socket screw (ISO 10642 / DIN 7991) | 3 | | Wear strip to quadrant base |
+| #4-40 × 1/2" pan-head screw, black 18-8 | 3 | 91249A111 (OpenHornet) | Slot insert front tongue (1); aft closeout, pending (2) |
+| #4-40 × 7/8" pan-head screw, black 18-8 | 1 | 91249A120 (OpenHornet) | Slot insert aft tongue |
+| #4-40 hex nut, 18-8 | 2 | 91841A005 (OpenHornet) | Slot insert tongues |
+| 4-40 brass heat-set insert for plastics | 3 | 93365A120 | Aft closeout, pending |
+| #4-40 × 1/4" pan-head screw | 1 | 90272A106 | Aft closeout, pending |
+
+## Where it goes
+
+| Where | Hardware | Qty | Notes |
+|---|---|---|---|
+| Cradle to floor | #8-32 × 5/8" 82° flat-head | 6 | Into the existing OpenHornet floor inserts. The flat heads centre in the cradle's 90° cone seats. A 3/4" screw would run about 2 mm past the bottom of the 10 mm inserts. |
+| Gemini and quadrant base to cradle | M6 × 20 (4), M6 × 25 (2), M6 nut (6) | 6 | The nuts go in the cradle pockets. The centre two bolts pass through the quadrant posts and need 25 mm; at 20 mm they stop short of the nut's far face. |
+| Arms to the Gemini lever blocks | M4 × 12 countersunk socket | 4 | Two per arm, into the tapped blocks. The Ø4.5 holes are 82° countersunk to Ø9, so a cap-screw head would sit only on the countersink edge. |
+| Wear strip to quadrant base | M3 × 10 countersunk socket | 3 | From the inboard face, through the base and threaded into the strip's Ø2.6 pilot holes. The heads sit flush. **Nothing may stand proud on either face of the base: the arms pass 1.8 mm away.** |
+| Slot insert | Front: #4-40 × 1/2" + nut. Aft: #4-40 × 7/8" + nut | 2 | These are OpenHornet's front and aft brush-bracket screws, nuts and holes (-15 and -14); use the hole at x ≈ 49 of each pair. The front screw goes through the tongue into the aux spacer's back face, with the nut inside the spacer. The aft screw goes through the tongue and the rail, with the nut behind the rail. Drive both horizontally through the open slot, with the throttles at OFF for the front screw and at MAX for the aft one. |
+| Aft closeout | Pending | | See [open items](open-items.md). |
+| Slot brush | 2" nylon strip brush | 1 × 5 ft | Cut 194 mm (main insert groove), 32 mm (front insert groove) and 156 mm (rail channel). The grooves have no retaining lip, so run a thin bead of CA or hot glue along the backing. |
+| Quadrant base cross-holes | None | | The eight Ø3.5 holes across the base centre are unused OpenHornet holes. Leave them empty, because anything in them would hit the arms. |
