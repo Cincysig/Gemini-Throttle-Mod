@@ -31,7 +31,8 @@ FILES = {
     'arm_out':  ('arm_outboard_Body108_v7_voids_filled.stl', 'arm'),
     'lift_in':  ('finger_lift_inboard_Body88_v5_tip_gap.stl', 'arm'),
     'lift_out': ('finger_lift_outboard_Body84_v5_tip_gap.stl', 'arm'),
-    'insert':   ('slot_insert_v5_legend_reads_from_seat.stl', 'id'),
+    'insert':   ('slot_insert_v6_black_PETG.stl', 'id'),
+    'inlay':    ('slot_insert_v6_white_PETG_inlay.stl', 'id'),   # white PETG legend, flush in the insert
     'closeout': ('aft_closeout_v2_OH_travel.stl', 'id'),
     'rail':     ('OH4A1A1-20_sub_console_rail_MOD_v2_channel_to_y334.stl', 'id'),
 }
@@ -91,7 +92,7 @@ C = {
     'cradle': (0.33, 0.52, 0.74), 'quadrant': (0.90, 0.58, 0.24), 'strip': (0.84, 0.30, 0.28),
     'arm_in': (0.38, 0.66, 0.44), 'arm_out': (0.38, 0.66, 0.44),
     'lift_in': (0.62, 0.48, 0.78), 'lift_out': (0.62, 0.48, 0.78),
-    'insert': (0.92, 0.80, 0.33), 'closeout': (0.42, 0.74, 0.80), 'rail': (0.74, 0.60, 0.48),
+    'insert': (0.92, 0.80, 0.33), 'inlay': (0.97, 0.97, 0.95), 'closeout': (0.42, 0.74, 0.80), 'rail': (0.74, 0.60, 0.48),
     'gemini': (0.26, 0.27, 0.30), 'floor': (0.86, 0.86, 0.84),
     'old': (0.80, 0.81, 0.83), 'new': (0.96, 0.55, 0.18), 'part': (0.44, 0.50, 0.58),
 }

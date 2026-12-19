@@ -1,6 +1,6 @@
 # Parts to print
 
-Print all ten parts in **PETG**. The pictures show each part the way it is installed. The "Print it" line says how to put it on the bed.
+Print all ten parts in **black PETG**. The slot insert also needs a little **white PETG** for its legend, printed in the same job on a multi-colour printer. The pictures show each part the way it is installed. The "Print it" line says how to put it on the bed.
 
 ![All ten printed parts](images/parts_overview.png)
 
@@ -61,10 +61,14 @@ The quadrant base settings below come from the design notes. Where no setting is
 
 ![Slot insert](images/parts/insert.png)
 
-- **File:** [`slot_insert_v5_legend_reads_from_seat.stl`](../print/slot_insert_v5_legend_reads_from_seat.stl)
-- **Print it:** top face down, with the legend on the bed. No supports.
+- **Files:** two parts of one print, in the same coordinates so they line up when loaded together:
+  - [`slot_insert_v6_black_PETG.stl`](../print/slot_insert_v6_black_PETG.stl): the body, in black PETG.
+  - [`slot_insert_v6_white_PETG_inlay.stl`](../print/slot_insert_v6_white_PETG_inlay.stl): the legend letters and ticks, in white PETG.
+  - [`slot_insert_v6_two_colour.3mf`](../print/slot_insert_v6_two_colour.3mf): both parts as one object, already turned legend-down and centred on a 256 × 256 mm bed.
+- **Print it:** top face down, with the legend on the bed. No supports. Only the first 1 mm (about 5 layers at 0.2 mm) has both colours; everything above it is black.
+- **Load it:** open the 3MF. It comes in as one object with two parts. In the object list, set the inlay part to your white PETG slot and the body to black. If you load the two STLs instead, select both and load them together, then answer **Yes** when the slicer asks whether to load them as one object with multiple parts.
 - **Job:** fills the inboard side of the throttle slot. It holds the slot brush and carries the OFF / IDLE / MIL / MAX legend.
-- **Legend:** v5 turns each word 180° so it reads from the seat, the same way as OpenHornet's FRICTION legend beside it. On v4 the words were upside down. Reprint v4 if you have it.
+- **Legend:** white PETG letters (Arial Bold, 3 mm tall, strokes about 0.55 mm) and pointer ticks, inlaid 1 mm deep and flush with the top face. The ticks step to 0.6 mm deep next to the slot to clear the brush groove. The words read from the seat, the same way as OpenHornet's FRICTION legend beside it. Earlier versions had thinner letters cut into the black body only.
 
 ![Slot insert legend seen from the seat](images/slot_insert_legend.png)
 

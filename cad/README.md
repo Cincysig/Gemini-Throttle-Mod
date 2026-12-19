@@ -2,7 +2,7 @@
 
 The design source, for anyone who wants to change a part instead of just printing it.
 
-The design lives in Autodesk Fusion. All the files here were exported from it on 2026-12-17 and match the current print set in [`print/`](../print).
+The design lives in Autodesk Fusion. The files here were exported from it on 2026-12-17 (the slot insert files and the assembly on 2026-12-19) and match the current print set in [`print/`](../print).
 
 ## What's here
 
@@ -12,7 +12,7 @@ The design lives in Autodesk Fusion. All the files here were exported from it on
 |---|---|
 | `floor_cradle.f3d` | Floor cradle v6 |
 | `quadrant_base_and_wear_strip.f3d` | Quadrant base v7 and detent wear strip v9 |
-| `slot_insert.f3d` | Slot insert v5 |
+| `slot_insert.f3d` | Slot insert v6: black body and white legend inlay, as two bodies |
 | `arm_inboard_with_finger_lift.f3d` | Inboard arm v5 and inboard finger lift v5 |
 | `arm_outboard_with_finger_lift.f3d` | Outboard arm v7 and outboard finger lift v5 |
 | `aft_closeout.f3d` | Aft closeout v2 |
@@ -24,11 +24,11 @@ To use them, open Fusion and choose **File > Open > Open from my computer**, or 
 
 Some components still contain **hidden superseded bodies**, kept for history. They are named `SUPERSEDED …` or `zz SUPERSEDED …`. Only the visible bodies are current.
 
-If `slot_insert.f3d` won't open (an earlier export of it gave a Fusion warning), use `step/slot_insert_v5.step` instead.
+`slot_insert.f3d` opens with the correct bodies, but its legend text cuts show errors in the timeline, because the sketch text doesn't come through the archive export cleanly. If you need to edit the legend, rebuild those cuts, or start from `step/slot_insert_v6.step`.
 
 ### `step/`: STEP files for any CAD program
 
-- One STEP file per printed part, with the version number in the file name. These hold only the current bodies.
+- One STEP file per printed part, with the version number in the file name. These hold only the current bodies. `slot_insert_v6.step` holds the black body and the white inlay, which comes in as 17 separate pieces (13 letters and 4 ticks).
 - `reference_winwing_gemini_envelope.step` and `reference_grip_standins.step`: the same reference geometry as above.
 - `gemini_throttle_mod_assembly.step`: everything above in one file.
 

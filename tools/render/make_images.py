@@ -17,13 +17,23 @@ def full(k):
     return (k, P[k], color_of(k))
 
 
+def with_inlay(items):
+    """Add the white legend inlay wherever the slot insert is drawn, moved the same way."""
+    out = list(items)
+    for name, m, rgb in items:
+        if name == 'insert':
+            out.append(('inlay', moved(P['inlay'], m.vertices[0] - P['insert'].vertices[0]), C['inlay']))
+    return out
+
+
 def legend_closeup(scale_px_per_mm=14):
-    """The four slot-insert words as seen from the seat (forward up, inboard right), stacked MAX..OFF."""
-    ins = P['insert']
+    """The four slot-insert words as seen from the seat (forward up, inboard right), stacked MAX..OFF,
+    in the printed colours: black PETG body, white PETG letters."""
+    ins = P['insert']          # letters drawn brighter than 1.0 so top-lit white stays white
     W, H = 3600, 420
     X0, X1, Y0, Y1 = 21.0, 40.0, 100.0, 350.0
     frame = box((X0, Y0, 300), (X1, Y1, 300.1))
-    surf = render([('insert', ins, (0.86, 0.84, 0.68))], az=0, el=89.9, size=(W, H), margin=0, ss=2,
+    surf = render([('insert', ins, (0.18, 0.18, 0.20)), ('inlay', P['inlay'], (1.3, 1.3, 1.27))], az=0, el=89.9, size=(W, H), margin=0, ss=2,
                   edge_deg=10, depth_jump=0.05, fit_items=[('f', frame, (1, 1, 1))], out='/tmp/_legend_top.png')
     im = cv2.imread('/tmp/_legend_top.png')
     sc = min(W / (Y1 - Y0), H / (X1 - X0))
@@ -67,7 +77,7 @@ if 'hero' in which:
               ('Arms', 'arm_in', 'auto'), ('Finger lifts', 'lift_out', 'auto'), ('Detent wear strip', 'strip', 'auto'),
               ('Quadrant base', 'quadrant', 'auto'), ('WinWing Gemini (bought)', 'gem_housing', 'auto'),
               ('Floor cradle', 'cradle', 'auto'), ('OpenHornet console floor', 'floor', 'auto')]
-    render(items, az=35, el=24, size=(1600, 1150), margin=70, labels=labels, out=OUT + '/assembly.png')
+    render(with_inlay(items), az=35, el=24, size=(1600, 1150), margin=70, labels=labels, out=OUT + '/assembly.png')
     paste_inset(OUT + '/assembly.png', legend_closeup(13), corner='br')
 
 if 'exploded' in which:
@@ -84,7 +94,7 @@ if 'exploded' in which:
               ('Inboard arm + finger lift', 'arm_in', 'r'), ('Outboard arm + finger lift', 'arm_out', 'l'),
               ('Detent wear strip', 'strip', 'auto'), ('Quadrant base', 'quadrant', 'auto'),
               ('WinWing Gemini', 'gem_housing', 'auto'), ('Floor cradle', 'cradle', 'auto'), ('Console floor', 'floor', 'auto')]
-    render(items, az=35, el=20, size=(1600, 1300), margin=60, labels=labels, out=OUT + '/exploded.png')
+    render(with_inlay(items), az=35, el=20, size=(1600, 1300), margin=60, labels=labels, out=OUT + '/exploded.png')
 
 if 'steps' in which:
     STEPS = [
@@ -106,7 +116,7 @@ if 'steps' in which:
         labels = [(SHORT.get(k, 'WinWing Gemini'), k, SIDE.get(k, 'auto')) for k in new if not k.startswith('gem_') or k == 'gem_housing']
         if fn == 'step4_arms.png':
             labels = [('Arms (inboard and outboard)', 'arm_in', 'l'), ('Finger lifts', 'lift_out', 'r')]
-        render(items, az=35, el=24, size=(1200, 900), margin=50, labels=labels, out=OUT + '/' + fn, title=title, fit_items=fit)
+        render(with_inlay(items), az=35, el=24, size=(1200, 900), margin=50, labels=labels, out=OUT + '/' + fn, title=title, fit_items=fit)
         if fn == 'step5_top.png':
             paste_inset(OUT + '/' + fn, legend_closeup(10), corner='br')
 
@@ -127,7 +137,7 @@ if 'parts' in which:
     VIEWS = {'cradle': (-35, 25), 'quadrant': (-40, 22), 'strip': (150, 20), 'arm_in': (-15, 12), 'arm_out': (165, 12),
              'lift_in': (-15, 12), 'lift_out': (165, 12), 'insert': (35, 35), 'closeout': (-30, 40), 'rail': (-35, 35)}
     for k, (az, el) in VIEWS.items():
-        render([(k, P[k], C['part'])], az=az, el=el, size=(900, 650), margin=50, out=f'{OUT}/parts/{k}.png', title=NAMES[k])
+        render(with_inlay([(k, P[k], C['part'])]), az=az, el=el, size=(900, 650), margin=50, out=f'{OUT}/parts/{k}.png', title=NAMES[k])
         if k == 'insert':
             paste_inset(f'{OUT}/parts/{k}.png', legend_closeup(12), corner='br', caption='Legend, seen from the seat')
     # contact sheet

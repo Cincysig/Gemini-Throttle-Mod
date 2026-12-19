@@ -2,6 +2,16 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-19: slot insert v6 (white PETG legend inlay)
+
+- **Slot insert v6:** the OFF / IDLE / MIL / MAX legend and its pointer ticks are now white PETG, inlaid flush in the black body.
+  - The letters are now **Arial Bold**, still 3 mm tall and in the same places. The white strokes are about 0.55 mm wide; v5's Arial strokes were 0.36–0.40 mm, a single 0.4 mm nozzle line.
+  - The inlay is 1 mm deep. Next to the slot the ticks step to 0.6 mm deep, as before, to clear the brush groove.
+  - The part prints legend-down in one job on a multi-colour printer: only the first 1 mm has both colours. Nothing else on the part changed.
+  - **Reprint the slot insert** if you printed v5.
+- New print files: black body STL, white inlay STL and a two-part 3MF ready to load. The v5 STL has been removed.
+- Updated the STEP files (slot insert and full assembly), the Fusion archive, the render scripts and the pictures.
+
 ## 2026-12-17: grip wiring plan
 
 - Added the planned grip-to-base wiring to the [hardware list](docs/hardware.md#grip-wiring-planned): GX12 3-pin (20 AWG) and 6-pin (24 AWG) male-to-female cordsets, each 1 m long.

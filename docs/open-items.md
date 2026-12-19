@@ -22,6 +22,7 @@ The parts have been printed, but not every check below has been done in the Open
 - [ ] **Finger lifts.** The printed sliders are 6.3 mm shorter than the kit part. Check the feel at the OFF/IDLE gate and the AB bump.
 - [ ] **Slot insert fit.** Check how the front foot sits on the aux spacer top and the aft seat on the cover plate bar, then the alignment of both tongue holes with OpenHornet's bracket holes.
 - [ ] **Brush.** Glue the backings in and check the bristle drag on the arms.
+- [ ] **Slot insert v6 legend.** Print the two-colour slot insert and check that the white letters come out clean on the first layers and read well from the seat.
 
 ## Repository to-dos
 

@@ -9,7 +9,7 @@ This project adapts the [OpenHornet](https://github.com/jrsteensen/OpenHornet) F
 - keep the OpenHornet grip travel, with the OFF, IDLE, MIL and MAX AB detents;
 - fit the existing OpenHornet left-console structure;
 - bolt down to the existing OpenHornet floor inserts;
-- print every part in black PETG and use only standard hardware.
+- print every part in black PETG and use only standard hardware. The one exception is the slot insert's legend, which is inlaid in white PETG in the same print.
 
 The pictures are drawn from the pilot's side (aft and inboard, looking forward). The grips are left out because the model only has estimated stand-ins for them.
 
@@ -30,9 +30,9 @@ The pictures are drawn from the pilot's side (aft and inboard, looking forward).
 
 | Area | State |
 |---|---|
-| CAD design | Current (Dec 17, 2026); see the [changelog](CHANGELOG.md) |
+| CAD design | Current (Dec 19, 2026); see the [changelog](CHANGELOG.md) |
 | CAD clearance and travel checks | Done for the current parts |
-| Printing | Done |
+| Printing | Done, except slot insert v6 (white legend inlay, Dec 19), which needs printing |
 | Functional testing in the OpenHornet cockpit | In progress, not finished |
 | Aft closeout fixing | Open; see [open items](docs/open-items.md) |
 
@@ -51,7 +51,7 @@ Measured on the Gemini with an arm fitted, the lever stops at about −30° aft 
 ## Repository layout
 
 ```
-print/                 Current print files (STL), the ones to print
+print/                 Current print files (STL, plus a 3MF for the two-colour slot insert)
 cad/fusion/            Fusion archives (.f3d), one per modified component
 cad/step/              STEP files, one per part, plus the full mod assembly
 docs/parts.md          Every printed part with a picture and print orientation
