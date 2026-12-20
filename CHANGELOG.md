@@ -2,6 +2,14 @@
 
 Superseded print files aren't kept in this repository.
 
+## 2026-12-20: finger-lift hardware and assembly
+
+- New page: [finger lifts](docs/finger-lifts.md). It covers the spring, inserts, screws and spacers for each lift, the order of assembly, and the checks, with two new pictures.
+- **The bottom guide needs a 9/32" nylon spacer, not OpenHornet's 7/32" one.** On these arms the lift face is 6.6 mm from the arm boss, so the 7/32" (5.56 mm) spacer would let the washer clamp the lift.
+- OpenHornet's spring plunger (1368A15) is not used: our one-piece arms have no hole for it.
+- Added the finger-lift hardware to the [hardware](docs/hardware.md) buy list, and the travel and spring checks to [open items](docs/open-items.md).
+- No printed part changed.
+
 ## 2026-12-19: slot insert v6 (white PETG legend inlay)
 
 - **Slot insert v6:** the OFF / IDLE / MIL / MAX legend and its pointer ticks are now white PETG, inlaid flush in the black body.

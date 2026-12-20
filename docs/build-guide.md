@@ -50,7 +50,8 @@
 
 ![Step 4](images/step4_arms.png)
 
-1. Fit each finger lift to its arm.
+1. Fit each finger lift to its arm, with its spring, guide screws and spacers. [Finger lifts](finger-lifts.md) has the parts, the order and the checks.
+   - **Use a 9/32" spacer at the bottom guide, not OpenHornet's 7/32" one.** The 7/32" spacer is 1 mm too short for these arms and clamps the lift.
 2. Bolt each arm to its Gemini lever block with two **M4 × 12 countersunk screws** (ISO 10642).
    - The inboard arm goes on the inboard side of the quadrant base, and the outboard arm on the outboard side.
    - The arm holes are 82° countersunk, so cap screws won't seat properly.

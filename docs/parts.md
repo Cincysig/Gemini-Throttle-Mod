@@ -56,6 +56,7 @@ The quadrant base settings below come from the design notes. Where no setting is
   - [`finger_lift_outboard_Body84_v5_tip_gap.stl`](../print/finger_lift_outboard_Body84_v5_tip_gap.stl)
 - **Print them:** no orientation is set yet. Pick a flat face in the slicer.
 - **Job:** you lift them to get past the OFF/IDLE gate. Each tip is trimmed 0.9 mm so the two lifts can't touch. They are 6.3 mm shorter than the kit part.
+- **Hardware:** a spring, two heat-set inserts, screws and nylon spacers per lift. See [finger lifts](finger-lifts.md).
 
 ### 8. Slot insert
 

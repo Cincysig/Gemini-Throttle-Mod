@@ -20,9 +20,14 @@ The parts have been printed, but not every check below has been done in the Open
 - [ ] **Gemini housing clearance.** Check the arms against the real Gemini housing at full forward travel.
 - [ ] **NavyAce grips.** The grips in the model are estimated stand-ins seated on the M4 tongue. Measure the real grips and recheck their clearance to the slot insert, closeout and rail through full travel, including with the throttles split.
 - [ ] **Finger lifts.** The printed sliders are 6.3 mm shorter than the kit part. Check the feel at the OFF/IDLE gate and the AB bump.
+- [ ] **Finger-lift travel and spring.** The bottom slot allows about 3.6 mm (inboard) and 3.4 mm (outboard) of lift; the gate needs about 3 mm. Check that both lifts clear the gate and that the spring force feels right. See [finger lifts](finger-lifts.md#checks).
 - [ ] **Slot insert fit.** Check how the front foot sits on the aux spacer top and the aft seat on the cover plate bar, then the alignment of both tongue holes with OpenHornet's bracket holes.
 - [ ] **Brush.** Glue the backings in and check the bristle drag on the arms.
 - [ ] **Slot insert v6 legend.** Print the two-colour slot insert and check that the white letters come out clean on the first layers and read well from the seat.
+
+## Parts to pick
+
+- [ ] **Finger-lift bottom spacer.** Pick a part number for a #4 nylon spacer, 3/16" OD × 9/32" long ([finger lifts](finger-lifts.md#the-bottom-spacer)).
 
 ## Repository to-dos
 

@@ -20,6 +20,7 @@ The pictures are drawn from the pilot's side (aft and inboard, looking forward).
 | Print the parts | [Parts to print](docs/parts.md): pictures, files and print orientation |
 | Build it | [Build guide](docs/build-guide.md): step by step, with pictures |
 | Buy the hardware | [Hardware](docs/hardware.md), including the planned GX12 grip wiring |
+| Finish the finger lifts | [Finger lifts](docs/finger-lifts.md): spring, screws and spacers, order of assembly, checks |
 | Edit the design | [CAD files](cad/README.md): Fusion archives (.f3d) and STEP |
 | See what changed | [Changelog](CHANGELOG.md) |
 | See what's still open | [Open items](docs/open-items.md) |
@@ -33,6 +34,7 @@ The pictures are drawn from the pilot's side (aft and inboard, looking forward).
 | CAD design | Current (Dec 19, 2026); see the [changelog](CHANGELOG.md) |
 | CAD clearance and travel checks | Done for the current parts |
 | Printing | Done, except slot insert v6 (white legend inlay, Dec 19), which needs printing |
+| Finger-lift hardware | Listed with an assembly order (Dec 20); [not yet built or tested](docs/finger-lifts.md#checks) |
 | Functional testing in the OpenHornet cockpit | In progress, not finished |
 | Aft closeout fixing | Open; see [open items](docs/open-items.md) |
 
@@ -57,6 +59,7 @@ cad/step/              STEP files, one per part, plus the full mod assembly
 docs/parts.md          Every printed part with a picture and print orientation
 docs/build-guide.md    Step-by-step assembly with pictures
 docs/hardware.md       Buy list and where each fastener goes
+docs/finger-lifts.md   Finger-lift springs, screws and spacers, and how they go together
 docs/travel.md         Detent angles and grip travel
 docs/design-notes.md   Key geometry and what was checked in CAD
 docs/open-items.md     Open decisions and checks still to finish
